@@ -1,0 +1,13 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary and lock files
+~$*.docx
+~$*.xlsx
+*.tmp
+
+# VS Code / OS files
+.DS_Store
+Thumbs.db
