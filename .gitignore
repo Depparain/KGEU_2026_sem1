@@ -3,6 +3,8 @@ __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
+allure-results/
+allure-report/
 
 # Temporary and lock files
 ~$*.docx
