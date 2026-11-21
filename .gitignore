@@ -14,3 +14,9 @@ allure-report/
 # VS Code / OS files
 .DS_Store
 Thumbs.db
+
+# Agent configuration files
+AGENTS.md
+IDENTITY.md
+SOUL.md
+USER.md
